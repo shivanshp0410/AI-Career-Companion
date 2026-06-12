@@ -1,0 +1,43 @@
+Build a modern, responsive, and professional website called AI Career Companion for Students. This is a student project that helps users explore career paths, required skills, interview preparation, and learning roadmaps.
+
+The website must include both the website pages/sections and a built-in chatbot section in one single project.
+
+Website requirements
+Create these sections:
+
+Hero section with a strong title, subtitle, and call-to-action button
+About section explaining the purpose of the platform
+Career Paths section with cards for roles like AI Engineer, Data Analyst, Web Developer, Product Manager, and UI/UX Designer
+Skills Roadmap section showing the main skills needed for each role
+Interview Preparation section with practical tips and sample questions
+FAQ section with 5–6 common student questions and answers
+Contact section for support or questions
+Chatbot requirements
+Add a career guidance chatbot directly into the website.
+
+The chatbot should appear as a visible widget or embedded panel on the page
+Add a button such as Ask Career Bot or Chat with AI
+The chatbot should answer student questions about careers, skills, interviews, and learning paths
+Make the chatbot feel like a friendly career mentor
+Leave a clear place for chatbot embed code/script if needed
+Ensure the chatbot is integrated naturally into the site layout
+Design requirements
+Make the website modern, clean, and visually attractive
+Use a student-friendly layout
+Fully responsive for mobile and desktop
+Use cards, icons, buttons, and clear sections
+Keep the text short, clear, and professional
+Use a polished color palette
+Content requirements
+Add sample but relevant content for all sections
+Use career guidance language throughout the site
+Make the content useful, practical, and realistic
+Add sample FAQ questions and short answers
+Technical requirements
+Generate complete working code
+Keep the structure organized and easy to edit
+Make the website ready for publishing
+Use reusable components if possible
+Final goal
+Create a polished AI-powered student career guidance platform that includes both the website and the chatbot in one complete Replit project.
+
